@@ -1,6 +1,6 @@
 ## klanten
-- [ ] faq
-- [ ] mails mbt inplannen intake
+- [x] faq
+- [x] mails mbt inplannen intake
 - [ ] presentatie intake
 - [ ] intake: welke interventies worden er gedaan bij elk kwadrant?
 
